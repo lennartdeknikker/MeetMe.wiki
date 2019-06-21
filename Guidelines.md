@@ -1,4 +1,6 @@
 # Git Guidelines
+These guidelines are partly copied from our other project: [orbit-ai](https://github.com/SqueezyDough/orbit-ai/wiki/Guidelines)
+
 ## Commits
 To commit a feature, you'll first have to create a branch from the master. When creating a new branch type the following command in the terminal:
 
