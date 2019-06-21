@@ -32,9 +32,42 @@ git commit -m ":recycle: Refactor sync form"
 To exit the vile VIM press `escape` and then type `:wq`.
 
 # JS guidelines
-We use es6 for our javascript. The app follows a MVC structure. 
+We use es6 for our javascript.
 
 # Template engine
 We use ejs as our template engine. For more guidelines see the [ejs documentation](https://ejs.co/)
 
 # CSS guidelines
+We will group our CSS properties by type. The following example from [CSS Tricks](https://css-tricks.com/poll-results-how-do-you-order-your-css-properties/) shows what this looks like:
+```
+.selector {
+  /* Positioning */
+  position: absolute;
+  z-index: 10;
+  top: 0;
+  right: 0;
+
+  /* Display & Box Model */
+  display: inline-block;
+  overflow: hidden;
+  box-sizing: border-box;
+  width: 100px;
+  height: 100px;
+  padding: 10px;
+  border: 10px solid #333;
+  margin: 10px;
+
+  /* Color */
+  background: #000;
+  color: #fff
+  
+  /* Text */
+  font-family: sans-serif;
+  font-size: 16px;
+  line-height: 1.4;
+  text-align: right;
+
+  /* Other */
+  cursor: pointer;
+}
+```
