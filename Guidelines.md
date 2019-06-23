@@ -4,7 +4,11 @@ These guidelines are partly copied from our other project: [orbit-ai](https://gi
 ## Commits
 To commit a feature, you'll first have to create a branch from the master. When creating a new branch type the following command in the terminal:
 
-`git co -b <#issuenr-your-feature-name>`
+`git checkout -b <#issuenr-your-feature-name>`
+
+After creating a new branch, it only exists locally. To publish the new branch, use
+
+`git push -u origin <#issuenr-your-feature-name>`
 
 When working on your feature, try to commit regularly. To commit follow the following guideline:
 
