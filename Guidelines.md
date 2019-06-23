@@ -73,3 +73,20 @@ We will group our CSS properties by type. The following example from [CSS Tricks
   cursor: pointer;
 }
 ```
+When changing the style from a element that is inside another element (like ```a img{```) or editing a class or id from another element we will nest them like the following example:
+```
+nav {
+    background-color: white;
+}
+
+    nav a {
+        color: #d0006f;
+
+        font-weight: bold;
+        text-decoration: none;
+    }
+
+        nav a:nth-child(2) img {
+            width: 7.5em;
+        }
+```
